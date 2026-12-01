@@ -7,7 +7,7 @@ image: steam/evil-moon-unspoken-demo/img-1.jpg
 
 # Basic setup 
 
-![Grand Theft Auto III PCSX2 Screenshot](../img/gta3-1.png)
+![Evil Moon: Unspoken Screenshot](img-1.jpg)
 *PCSX2 screenshot*
 
 My goal with this setup was to recreate a native PS2 look. More specifically, I wanted to feel as though I was playing the game on original hardware without the image appearing too sharp or upscaled. PCSX2 is configured to native 4:3 resolution by default, which is great.
