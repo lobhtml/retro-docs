@@ -10,7 +10,3 @@ description: Retro gaming and computing blog
 - [1.111B class .xyz domains unaffected by price increase](posts/domain-xyz.md)
 - [Is this Pokemon Diamond DS cart fake or real?](posts/pokemon-ds-cart.md)
 
-# Game reviews
-
-- [Evil Moon: Unspoken (Demo)](steam/evil-moon-unspoken-demo/review.md)
-
