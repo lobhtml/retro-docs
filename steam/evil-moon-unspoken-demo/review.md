@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Evil Moon: Unspoken (Demo)"
+title: "REVIEW: Evil Moon: Unspoken (Demo)"
 description: 30 November 2026
 image: steam/evil-moon-unspoken-demo/img-1.jpg
 ---
