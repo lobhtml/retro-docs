@@ -1,5 +1,6 @@
 # _includes
 - Custom favicon added
+- Custom favicon changed 1/12/2026
 - Google tag installed
 - Google Search Console verification added
   
